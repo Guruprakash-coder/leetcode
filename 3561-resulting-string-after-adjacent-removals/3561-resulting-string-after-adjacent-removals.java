@@ -15,9 +15,9 @@ class Solution {
         }
         StringBuilder ans=new StringBuilder();
         while(!st.isEmpty()){
-            ans.insert(0,st.pop());
+            ans.append(st.pop());
         }
-        return ans.toString();
+        return ans.reverse().toString();
     }
     private boolean isconseq(char a,char b){
         int diff=Math.abs((a-'a')-(b-'a'));
