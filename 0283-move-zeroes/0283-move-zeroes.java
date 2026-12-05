@@ -6,7 +6,6 @@ class Solution {
                 swap(nums, i, j);
                 i++;
             }
-
        }
        
     }
