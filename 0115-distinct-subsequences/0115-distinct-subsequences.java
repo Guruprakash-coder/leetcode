@@ -6,9 +6,7 @@ class Solution {
         for(int[] d:dp){
             Arrays.fill(d,-1);
         }
-        for(int i=0;i<=n;i++){
-            System.out.println(Arrays.toString(dp[i]));
-        }
+        
         return f(s,t,dp,n,m);
     }
     private int f(String s,String t,int[][] dp,int i,int j){
