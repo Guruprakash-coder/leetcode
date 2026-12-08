@@ -6,7 +6,7 @@ class Solution {
         for(int i=1;i<n;i++){
             suf+=nums[i];
         }
-        System.out.println(suf);
+        
         long curr=nums[0];
         long min=Math.abs(curr - (suf/(n-1)));
         int ind=0;
