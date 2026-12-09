@@ -1,8 +1,8 @@
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
-        Map<Character,Set<Character>> map=new HashMap<>();
+        boolean[][] allowed=new boolean[128][128];
         for(char[] m:mappings){
-            map.computeIfAbsent(m[0],k-> new HashSet<>()).add(m[1]);
+            allowed[m[0]][m[1]]=true;
         }
 
         int n=s.length();
@@ -13,7 +13,7 @@ class Solution {
                 char a=sub.charAt(j);
                 char b=s.charAt(i+j);
                 if(a==b) continue;
-                if(!map.containsKey(a) || !map.get(a).contains(b)){
+                if(!allowed[a][b]){
                     flag=false;
                     break;
                 }
