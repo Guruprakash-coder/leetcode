@@ -19,7 +19,7 @@ class Solution {
                 }
             }
         }
-        dp=new int[n][m];
+        //dp=new int[n][m];
         for(int i=n-1;i>=0;i--){
             for(int j=0;j<m;j++){
                 if(grid[i][j]==0){
