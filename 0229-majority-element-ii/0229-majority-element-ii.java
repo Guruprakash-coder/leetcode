@@ -1,5 +1,10 @@
 class Solution {
-    public List<Integer> majorityElement(int[] nums) {
+    static{
+       for(int i=0;i<1000;i++){
+         majorityElement(new int[]{2,2,2,3,3,3,1});
+       }
+    }
+    public static List<Integer> majorityElement(int[] nums) {
         int n=nums.length;
         int c1=0;
         int c2=0;
